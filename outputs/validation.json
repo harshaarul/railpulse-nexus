@@ -1,0 +1,200 @@
+{
+  "synthetic": {
+    "seed": 42,
+    "reference_seed": 7,
+    "alarm_threshold": 0.47382497026494097,
+    "clear_threshold": 0.35065985358880863,
+    "fault_ramp_starts_min": 65,
+    "healthy_duty_pct": 30.33,
+    "leaking_duty_pct": 76.47,
+    "degradation": {
+      "events": [
+        {
+          "event": "Seeded leak",
+          "start": "2030-01-01 01:05:00",
+          "end": "2030-01-01 04:00:00",
+          "observed_h": 2.92,
+          "pre_event_observed_h": 0.0,
+          "result": "Detected during event",
+          "opened_at": "2030-01-01 01:14:20",
+          "lead_minutes": null
+        }
+      ],
+      "alert_episodes": 1,
+      "unmatched_alerts": 0,
+      "outside_observed_days": 0.045,
+      "unmatched_per_observed_day": 0.0
+    },
+    "pressure_only": {
+      "events": [
+        {
+          "event": "Seeded leak",
+          "start": "2030-01-01 01:05:00",
+          "end": "2030-01-01 04:00:00",
+          "observed_h": 2.92,
+          "pre_event_observed_h": 0.0,
+          "result": "Detected during event",
+          "opened_at": "2030-01-01 02:04:20",
+          "lead_minutes": null
+        }
+      ],
+      "alert_episodes": 1,
+      "unmatched_alerts": 0,
+      "outside_observed_days": 0.045,
+      "unmatched_per_observed_day": 0.0
+    },
+    "repair_scenarios": [
+      {
+        "scenario": "Immediate repair",
+        "repair_complete_min": 20.0,
+        "crossing_min": null,
+        "lowest_bar": 7.9620224417693635,
+        "duty_pct": 30.34722222222222,
+        "workload_ah": 9.836119123082108
+      },
+      {
+        "scenario": "Next window",
+        "repair_complete_min": 120.0,
+        "crossing_min": null,
+        "lowest_bar": 7.016090866810363,
+        "duty_pct": 42.70833333333333,
+        "workload_ah": 13.182669111767488
+      },
+      {
+        "scenario": "No repair",
+        "repair_complete_min": null,
+        "crossing_min": 120.33333333333333,
+        "lowest_bar": 5.78147232488442,
+        "duty_pct": 76.45833333333333,
+        "workload_ah": 22.162493363185387
+      }
+    ]
+  },
+  "historical": {
+    "status": "Evaluated",
+    "quality": {
+      "input_rows": 1516948,
+      "bad_timestamps": 0,
+      "duplicates": 0,
+      "invalid_required_rows": 0,
+      "cadence_s": 10.0,
+      "gap_limit_s": 40.0,
+      "gaps": 331
+    },
+    "first_timestamp": "2020-02-01 00:00:00",
+    "last_timestamp": "2020-09-01 03:59:50",
+    "reference_end_exclusive": "2020-03-01 00:00:00",
+    "reference_scored_rows": 213662,
+    "calibrated_features": [
+      "duty_fraction",
+      "load_recovery",
+      "mean_current",
+      "off_decay",
+      "oil_median",
+      "oil_spread",
+      "pressure_disagreement",
+      "pressure_median",
+      "pressure_spread",
+      "starts_per_hour"
+    ],
+    "lead_window_h": 24,
+    "alarm_threshold": 1.6415134819077413,
+    "clear_threshold": 0.7732142851441494,
+    "degradation": {
+      "events": [
+        {
+          "event": "F1",
+          "start": "2020-04-18 00:00:00",
+          "end": "2020-04-18 23:59:00",
+          "observed_h": 23.89,
+          "pre_event_observed_h": 19.95,
+          "result": "Detected during event",
+          "opened_at": "2020-04-18 00:58:11",
+          "lead_minutes": null
+        },
+        {
+          "event": "F2",
+          "start": "2020-05-29 23:30:00",
+          "end": "2020-05-30 06:00:00",
+          "observed_h": 6.5,
+          "pre_event_observed_h": 20.55,
+          "result": "Early warning",
+          "opened_at": "2020-05-29 05:30:10",
+          "lead_minutes": 1079.8
+        },
+        {
+          "event": "F3",
+          "start": "2020-06-05 10:00:00",
+          "end": "2020-06-07 14:30:00",
+          "observed_h": 47.67,
+          "pre_event_observed_h": 24.0,
+          "result": "Early warning",
+          "opened_at": "2020-06-05 07:44:07",
+          "lead_minutes": 135.9
+        },
+        {
+          "event": "F4",
+          "start": "2020-07-15 14:30:00",
+          "end": "2020-07-15 19:00:00",
+          "observed_h": 4.46,
+          "pre_event_observed_h": 17.03,
+          "result": "Early warning",
+          "opened_at": "2020-07-14 22:41:27",
+          "lead_minutes": 948.5
+        }
+      ],
+      "alert_episodes": 351,
+      "unmatched_alerts": 337,
+      "outside_observed_days": 143.789,
+      "unmatched_per_observed_day": 2.344
+    },
+    "pressure_only": {
+      "events": [
+        {
+          "event": "F1",
+          "start": "2020-04-18 00:00:00",
+          "end": "2020-04-18 23:59:00",
+          "observed_h": 23.89,
+          "pre_event_observed_h": 19.95,
+          "result": "Missed",
+          "opened_at": null,
+          "lead_minutes": null
+        },
+        {
+          "event": "F2",
+          "start": "2020-05-29 23:30:00",
+          "end": "2020-05-30 06:00:00",
+          "observed_h": 6.5,
+          "pre_event_observed_h": 20.55,
+          "result": "Missed",
+          "opened_at": null,
+          "lead_minutes": null
+        },
+        {
+          "event": "F3",
+          "start": "2020-06-05 10:00:00",
+          "end": "2020-06-07 14:30:00",
+          "observed_h": 47.67,
+          "pre_event_observed_h": 24.0,
+          "result": "Detected during event",
+          "opened_at": "2020-06-06 19:46:27",
+          "lead_minutes": null
+        },
+        {
+          "event": "F4",
+          "start": "2020-07-15 14:30:00",
+          "end": "2020-07-15 19:00:00",
+          "observed_h": 4.46,
+          "pre_event_observed_h": 17.03,
+          "result": "Detected during event",
+          "opened_at": "2020-07-15 18:18:30",
+          "lead_minutes": null
+        }
+      ],
+      "alert_episodes": 56,
+      "unmatched_alerts": 53,
+      "outside_observed_days": 143.789,
+      "unmatched_per_observed_day": 0.369
+    }
+  }
+}
